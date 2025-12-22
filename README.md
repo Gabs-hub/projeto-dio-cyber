@@ -1,5 +1,7 @@
 # Documentação resumida — Ransomware & Keylogger
 
+**Curso:** Cibersegurança 2025 — Santander Brasil + DIO 
+
 > **Aviso:** material para fins educacionais. **Não execute** em máquinas alheias ou em produção. Use apenas em ambientes isolados (VMs com snapshot) e com autorização.
 
 ## O que tem neste repositório
